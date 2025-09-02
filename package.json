@@ -1,0 +1,17 @@
+{
+  "name": "rastreador-asistencia",
+  "version": "1.0.0",
+  "description": "Rastreador de asistencia y calendario escolar (HTML+JS), optimizado móvil",
+  "keywords": [
+    "asistencia",
+    "calendario",
+    "escolar",
+    "attendance",
+    "school"
+  ],
+  "author": "Samuel Sznajder",
+  "license": "MIT",
+  "scripts": {
+    "start": "echo 'Open index.html in browser (no server required)'"
+  }
+}
